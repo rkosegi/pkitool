@@ -14,7 +14,7 @@
 
 module github.com/rkosegi/pkitool
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/go-task/slim-sprig v2.20.0+incompatible
@@ -24,7 +24,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	gopkg.in/yaml.v3 v3.0.1
-	software.sslmate.com/src/go-pkcs12 v0.7.4
+	software.sslmate.com/src/go-pkcs12 v0.8.0
 )
 
 require (
