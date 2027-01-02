@@ -26,4 +26,4 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
-    uses: rkosegi/github-workflows/.github/workflows/stale.yaml@28a41a4508302e445ef40d9b472f4007fc93da3f # v0.0.24
+    uses: rkosegi/github-workflows/.github/workflows/stale.yaml@95754fda64d6bdbf783c3072a7558137f0ed379a # v0.0.27
